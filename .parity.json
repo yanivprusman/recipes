@@ -1,0 +1,74 @@
+{
+ "pairs": [
+  {
+   "name": "app",
+   "web": [
+    "app",
+    "lib"
+   ],
+   "phone": [
+    "mobile"
+   ]
+  }
+ ],
+ "webOnly": {},
+ "phoneOnly": {},
+ "baseline": {
+  "app": {
+   "web": [
+    "add-ingredient",
+    "add-recipe-open",
+    "add-step",
+    "back-to-recipes",
+    "cancel-add-recipe",
+    "cancel-delete",
+    "confirm-delete",
+    "delete-recipe",
+    "ingredient-*",
+    "ingredient-check-*",
+    "ingredient-name-input-*",
+    "ingredient-qty-input-*",
+    "lang-*",
+    "new-add-ingredient",
+    "new-add-step",
+    "new-ingredient-name-*",
+    "new-ingredient-qty-*",
+    "new-recipe-name",
+    "new-remove-ingredient-*",
+    "new-remove-step-*",
+    "new-step-*",
+    "new-yield-amount",
+    "new-yield-unit",
+    "recipe-card-*",
+    "recipe-name",
+    "recipe-name-input",
+    "remove-ingredient-*",
+    "remove-step-*",
+    "save-recipe",
+    "scale-input",
+    "scale-mode",
+    "scale-reset",
+    "search-recipes",
+    "slide-*",
+    "step-*",
+    "step-check-*",
+    "step-input-*",
+    "step-mode",
+    "step-mode-back",
+    "step-mode-back-to-recipe",
+    "step-mode-counter",
+    "step-mode-footage",
+    "step-mode-ingredients",
+    "step-mode-listen-*",
+    "step-mode-narration",
+    "step-mode-narration-toggle",
+    "step-mode-scroll-hint",
+    "step-mode-scroller",
+    "step-mode-start-over",
+    "translated-note",
+    "translation-pending"
+   ],
+   "phone": []
+  }
+ }
+}
